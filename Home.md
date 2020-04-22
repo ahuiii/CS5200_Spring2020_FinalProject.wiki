@@ -1,7 +1,77 @@
 # Project Management Tool
-## 1. The Steps about how to Compile and Run: 
-      1. download the package.
-      2. In the terminal navigate to the backend package, use the command - mvn clean install.
+
+## Data Model Descriptions
+Our project is to design a Project Management system. This system can manage different projects, including checking, updating, and deleting the projects. This system helps users to efficiently manage their own work, promote the distribution and communication of tasks among team members, and the leaders can easily know the progress of the project at any time.
+### * UML diagram
+### * Data Model
+#### **1. Users**
+We have two user roles in our design: leaders and software engineer and all roles are inherited from users. 
+#####  **a.Leaders:**
+######      CRUD projects
+######      Assign projects to software engineers 
+#####  **b.Software engineers:**
+###### CRUD projects. 
+###### A software engineer could have many projects to do
+
+#### **2.Admin:**
+###### admin could manage all the users and domain objects.
+
+#### **3.Domain objects**
+
+We have three domain projects: Project and Team and Task.
+
+**1)Project:**
+A project has one Backlog and many projects tasks
+A project could be assigned to many software engineers and an engineer could participate in many projects, which cause weak to weak relationships. Thus we use the team object as an association class and contains corresponding attributes. 
+
+**2)Team:**
+a team consists of one leader and multiple software engineers. 
+A team is supposed to do one project
+
+**3)Task:**
+a project contains many tasks
+a task has a project sequence. Thus, users could manage their works by setting the tasks as TODO or Done. 
+a task has an attribute named priority. Users could set and switch the tasks’ priority like high, medium, low.
+users could CRUD tasks in the project.
+
+#### **4. Other Relationship representation**
+
+Generalization: leaders and software engineers are inherited from users. 
+
+Enumeration:  The attributes such as user type and Project Priority are Enumeration type.
+
+Aggregation: Team and software engineers are aggregation relationships. Even if the team dissolved, all the engineers still stay.
+
+Composition: Backlog and Project Task have a strong life dependency on the project. If the project is deleted, the backlog and tasks are all deleted.
+
+### Accounts
+**Admin**  chengchengliu226@gmail.com/123		        
+**Leader** cl5306@nyu.edu/123
+**Engineer** aaa@aa.com
+
+## Testing
+### Test Procedures
+
+**1. database information:**
+hostname: cs5200-spring2020-chengcheng.czghcon67pat.us-east-2.rds.amazonaws.com
+username: ChengchengLiu
+password: loveCC226
+port: 3306
+
+**2. run backend:** In the terminal navigate to the backend package
+   * mvn clean install 
+
+**3. run frontend:** In the terminal navigate to the backend package
+   * npm install
+   * npm start
+
+**4. All API we create:** after running the backend you could open the link below and find all the API we created
+http://localhost:8080/swagger-ui/index.html?configUrl=/v3/api-docs/swagger-config#/
+
+
+
+
+
       3. Use the ide import of the project and run as JAVA application.
       4. Navigate to the front-end file, use the command - npm install -npm start 
       5. You will see the Home page.
