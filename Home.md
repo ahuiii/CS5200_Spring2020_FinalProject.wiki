@@ -3,7 +3,7 @@
 ## Data Model Descriptions
 Our project is to design a Project Management system. This system can manage different projects, including checking, updating, and deleting the projects. This system helps users to efficiently manage their own work, promote the distribution and communication of tasks among team members, and the leaders can easily know the progress of the project at any time.
 ### * UML diagram
-![](https://drive.google.com/drive/u/2/folders/19KPkh5xzN3NERxhUa8wnQf635q8dKf82)
+![](https://github.com/ahuiii/CS5200_Spring2020_FinalProject/blob/master/Desktop/cs5200_Spring2020_FinalProject/Final_project.pdf)
 ### * Data Model
 **1. Users** : 
 
