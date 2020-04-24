@@ -5,8 +5,8 @@ Our project is to design a Project Management system. This system can manage dif
 ### * UML diagram
 [https://github.com/ahuiii/CS5200_Spring2020_FinalProject/blob/master/Desktop/cs5200_Spring2020_FinalProject/Final_project.pdf](https://github.com/ahuiii/CS5200_Spring2020_FinalProject/blob/master/Desktop/cs5200_Spring2020_FinalProject/Final_project.pdf)
 
-### * Video Link (we are figuring out how to deploy on the YouTube)
-https://drive.google.com/file/d/1buTGyJows0db2TTFoXSK-m0W-WMitthl/view?usp=sharing
+### * Video Link 
+https://www.youtube.com/watch?v=oeJPvhKAcf4
 
 ### * Data Model
 **1. Users** : 
